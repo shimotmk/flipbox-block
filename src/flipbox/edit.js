@@ -6,7 +6,7 @@ import {
 	InnerBlocks,
 	useBlockProps,
 	InspectorControls,
-	HeightControl,
+	DimensionControl,
 } from '@wordpress/block-editor';
 import {
 	__experimentalToolsPanel as ToolsPanel, // eslint-disable-line
@@ -144,7 +144,7 @@ export default function FlipBoxEdit( props ) {
 							/>
 						</ToggleGroupControl>
 						<hr />
-						<HeightControl
+						<DimensionControl
 							label={ __( 'Height', 'flip-box-block' ) }
 							value={ flipboxHeight }
 							onChange={ ( value ) => {

@@ -2,10 +2,10 @@
 Contributors: shimotomoki
 Donate link: https://www.amazon.jp/hz/wishlist/ls/2N2XNHHUW2GXP?ref_=wl_share
 Tags: gutenberg,block,FlipBox,
-Requires at least: 7.0
-Tested up to: 7.1
-Stable tag: 0.9.0
-Requires PHP: 7.4
+Requires at least: 7.1
+Tested up to: 7.2
+Stable tag: 1.0.0
+Requires PHP: 8.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +24,14 @@ https://www.youtube.com/watch?v=4tb2vQKirt0
 == Frequently Asked Questions ==
 
 == Changelog ==
+
+= 1.0.0 =
+* Tested up version
+* Update to use DimensionControl instead of HeightControl.
+* Update the PHP version to 8.3 or higher
+* Remove `fill="none"` from the icon so that it displays correctly.
+* Added support for allowedBlocks
+* Update the @wordpress/scripts package
 
 = 0.9.0 =
 * Tested up version
